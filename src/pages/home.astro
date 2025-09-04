@@ -1,0 +1,39 @@
+---
+import Layout from "../layouts/Layout.astro"
+---
+
+<Layout title='Home'>
+	<div class='min-h-screen bg-gray-100 flex flex-col'>
+		<!-- Navbar -->
+		<header class='bg-indigo-600 text-white shadow-md'>
+			<div class='max-w-7xl mx-auto px-4 py-4 flex justify-between items-center'>
+				<h1 class='text-xl font-bold'>Mi Dashboard</h1>
+				<a href='/' class='bg-red-500 hover:bg-red-600 px-3 py-1 rounded-lg text-sm'> Cerrar sesión </a>
+			</div>
+		</header>
+
+		<!-- Contenido -->
+		<main class='flex-1 max-w-7xl mx-auto px-4 py-8 grid grid-cols-1 md:grid-cols-3 gap-6'>
+			<!-- Card 1 -->
+			<div class='bg-white p-6 rounded-xl shadow hover:shadow-lg transition'>
+				<h2 class='text-lg font-semibold text-gray-800'>Tareas Pendientes</h2>
+				<p class='text-gray-600 mt-2'>5 tareas asignadas</p>
+			</div>
+
+			<!-- Card 2 -->
+			<div class='bg-white p-6 rounded-xl shadow hover:shadow-lg transition'>
+				<h2 class='text-lg font-semibold text-gray-800'>Notificaciones</h2>
+				<p class='text-gray-600 mt-2'>3 mensajes nuevos</p>
+			</div>
+
+			<!-- Card 3 -->
+			<div class='bg-white p-6 rounded-xl shadow hover:shadow-lg transition'>
+				<h2 class='text-lg font-semibold text-gray-800'>Progreso</h2>
+				<p class='text-gray-600 mt-2'>75% completado</p>
+				<div class='w-full bg-gray-200 rounded-full h-2 mt-3'>
+					<div class='bg-indigo-600 h-2 rounded-full' style='width: 75%'></div>
+				</div>
+			</div>
+		</main>
+	</div>
+</Layout>
